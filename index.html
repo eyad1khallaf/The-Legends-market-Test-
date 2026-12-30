@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Legends Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="mark">TL</span><span>THE LEGENDS <b>MARKET</b></span></a>
+    <button class="login" id="loginBtn">تسجيل الدخول</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">THE LEGENDS RP • COMMUNITY MARKET</div>
+      <h1>سوق <span>ذا ليجندز</span></h1>
+      <p>اعرض ممتلكاتك للبيع أو ابحث عن اللي تحتاجه داخل السيرفر.</p>
+      <button class="primary" id="openForm">＋ أضف إعلانك</button>
+    </section>
+
+    <section class="market">
+      <div class="section-head">
+        <div><h2>أحدث الإعلانات</h2><p>إعلانات اللاعبين داخل The Legends RP</p></div>
+        <input id="search" type="search" placeholder="ابحث عن إعلان...">
+      </div>
+      <div class="filters">
+        <button class="filter active" data-category="الكل">الكل</button>
+        <button class="filter" data-category="سيارات">سيارات</button>
+        <button class="filter" data-category="عقارات">عقارات</button>
+        <button class="filter" data-category="أخرى">أخرى</button>
+      </div>
+      <div id="listings" class="listings"></div>
+      <p class="empty" id="empty">مفيش إعلانات حاليًا. كن أول واحد يضيف إعلان!</p>
+    </section>
+  </main>
+
+  <footer>THE LEGENDS MARKET <span>•</span> مجتمع The Legends RP</footer>
+
+  <dialog id="adDialog">
+    <form id="adForm" method="dialog">
+      <div class="dialog-head"><h2>إضافة إعلان</h2><button type="button" class="close" id="closeForm">×</button></div>
+      <label>عنوان الإعلان<input name="title" required maxlength="60" placeholder="مثال: سيارة للبيع"></label>
+      <label>القسم
+        <select name="category"><option>سيارات</option><option>عقارات</option><option>أخرى</option></select>
+      </label>
+      <label>السعر بعملة السيرفر<input name="price" type="number" min="1" required placeholder="اكتب السعر"></label>
+      <label>اسمك داخل السيرفر<input name="seller" required maxlength="30" placeholder="اسم اللاعب"></label>
+      <label>تفاصيل الإعلان<textarea name="description" rows="3" maxlength="300" placeholder="اكتب تفاصيل بسيطة..."></textarea></label>
+      <button class="primary full" type="submit">نشر الإعلان</button>
+      <p class="note">نسخة تجريبية: الإعلانات محفوظة على نفس المتصفح فقط.</p>
+    </form>
+  </dialog>
+
+  <dialog id="loginDialog">
+    <div class="login-content">
+      <div class="dialog-head"><h2>تسجيل الدخول</h2><button type="button" class="close" id="closeLogin">×</button></div>
+      <p>تسجيل الدخول عبر Discord أو Gmail يحتاج ربط حسابات OAuth وإعدادات آمنة قبل إطلاق الموقع.</p>
+      <button class="secondary full" id="loginOk">حسنًا</button>
+    </div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
